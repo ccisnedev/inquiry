@@ -33,6 +33,9 @@ class FakePlatformOps implements PlatformOps {
   @override
   final String assetName;
 
+  @override
+  bool get defersDeletion => false;
+
   /// What [getEnvVariable] returns for every name.
   final String? fakeEnvValue;
 

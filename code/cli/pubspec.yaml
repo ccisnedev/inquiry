@@ -7,8 +7,8 @@ environment:
   sdk: ^3.8.1
 dependencies:
   cli_router: ^0.2.1
-  datajack: ^0.2.0
-  modular_cli_sdk: ^0.8.3
+  datajack: ^0.3.1
+  modular_cli_sdk: ^0.12.0
   skillwire: ^0.2.0
   path: ^1.9.1
   yaml: ^3.1.3
